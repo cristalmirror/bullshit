@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/proyecto/build/docker/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

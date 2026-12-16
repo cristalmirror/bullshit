@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.21)
+project(Contador LANGUAGES CXX)
+find_package(Slint 1.19.1 CONFIG REQUIRED)
+add_executable(contador src/main.cpp)
+target_compile_features(contador PRIVATE cxx_std_20)
+target_link_libraries(contador PRIVATE Slint::Slint)
+slint_target_sources(contador ui/panel.slint EDITION 1.19)
+
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    set_target_properties(contador PROPERTIES INSTALL_RPATH "$ORIGIN")
+    install(TARGETS contador RUNTIME DESTINATION .)
+    install(FILES "${Slint_DIR}/../../libslint_cpp.so" DESTINATION .)
+endif()

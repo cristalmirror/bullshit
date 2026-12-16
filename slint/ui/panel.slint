@@ -1,0 +1,37 @@
+/*
+ * I don't know so mach of slint, so
+ * is a good moment to lern slint
+ * not only for C++, also to Rust
+ * and other OS like Android. 
+ */
+
+import { Button, HorizontalBox, VerticalBox } from "std-widgets.slint";
+
+
+export component Panel inherits Window {
+    title: "First Counter";
+    preferred-width: 360px;
+    preferred-height: 180px;
+    in-out property <int> total: 0;
+    callback cambiar(int);
+
+    VerticalBox {
+        Text {
+            text: "Total: \{root.total}";
+            font-size: 26px;
+            horizontal-alignment: center;
+        }
+        HorizontalBox {
+            Button { /* buton add */
+                text: "Substract";
+                enabled: root.total > 0;
+                clicked => { root.cambiar(-1); }
+            }
+            Button {
+                text: "Add";
+                enabled: root.total < 100;
+                clicked => { root.cambiar(1); }
+            }
+        }
+    }
+}
