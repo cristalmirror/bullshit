@@ -1,2 +1,0 @@
-/proyecto/dist/contador
-/proyecto/dist/libslint_cpp.so

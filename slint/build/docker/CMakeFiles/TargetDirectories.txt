@@ -1,7 +1,0 @@
-/proyecto/build/docker/CMakeFiles/contador.dir
-/proyecto/build/docker/CMakeFiles/edit_cache.dir
-/proyecto/build/docker/CMakeFiles/rebuild_cache.dir
-/proyecto/build/docker/CMakeFiles/list_install_components.dir
-/proyecto/build/docker/CMakeFiles/install.dir
-/proyecto/build/docker/CMakeFiles/install/local.dir
-/proyecto/build/docker/CMakeFiles/install/strip.dir

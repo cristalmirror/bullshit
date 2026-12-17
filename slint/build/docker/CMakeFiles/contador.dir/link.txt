@@ -1,1 +1,0 @@
-/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/contador.dir/link.d CMakeFiles/contador.dir/src/main.cpp.o CMakeFiles/contador.dir/slint_generated_panel_1.cpp.o -o contador   -L/opt/slint/lib  -Wl,-rpath,/opt/slint/lib: -lslint_cpp

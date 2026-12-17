@@ -1,2 +1,0 @@
-# Hashes of file build rules.
-548e619d31c846c03fd5d5efd1c9dbd5 panel.h
