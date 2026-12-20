@@ -1,4 +1,4 @@
 gitignore
-/build/
-/dist/
+slint/build/
+slint/dist/
 .#*
