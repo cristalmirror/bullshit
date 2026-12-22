@@ -6,7 +6,8 @@
  */
 
 #include <QApplication>
-#include <QWidget>
+#include <QPlainTextEdit>
+
 
 
 /*
@@ -16,9 +17,13 @@
  */
 int main(int argc, char *argv[]) {
     QApplication app(argc,argv); //int the app
-    QWidget window;//define windows
+    QPlainTextEdit window;              // define windows
+    
+                                      
     window.setWindowTitle("Second Window");//set tittle
     window.resize(420, 420);//define the size of window
-    window.show();//show the window in the screen
+    window.setPlainText("Hola Mundo!!!"); //print text
+    window.show();          // show the window in the screen
+      
     return app.exec(); //suport the firts thread resept the events.
 }
